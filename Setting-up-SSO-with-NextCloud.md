@@ -19,12 +19,12 @@
 
 ### C. Configure the Social Login App in NextCloud
 
-* Click on top right icon -> Administration Settings -> Administration -> Social login
-* Check the following settings:
+1. In NextCloud, click on top right icon -> Administration Settings -> Administration -> Social login
+2. Check the following settings:
 
 ![Screenshot 2023-07-28 at 17-49-44 Social login - Administration settings - Nextcloud](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/732c22c5-5906-472c-ac4d-c78bc943948e)
 
-* Add a Custom OAuth2 entry with the following settings:
+3. Add a Custom OAuth2 entry with the following settings:
     * API Base URL: `https://membres.les400coop.fr`
     * Authorize url: `https://membres.les400coop.fr/oauth/v2/auth`
     * Token url: `https://membres.les400coop.fr/oauth/v2/token`
