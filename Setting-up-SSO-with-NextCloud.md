@@ -25,6 +25,8 @@
 ![Screenshot 2023-07-28 at 17-49-44 Social login - Administration settings - Nextcloud](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/732c22c5-5906-472c-ac4d-c78bc943948e)
 
 3. Add a Custom OAuth2 entry with the following settings:
+    * Internal Name: 400Coop
+    * Title: 400Coop
     * API Base URL: `https://membres.les400coop.fr`
     * Authorize url: `https://membres.les400coop.fr/oauth/v2/auth`
     * Token url: `https://membres.les400coop.fr/oauth/v2/token`
