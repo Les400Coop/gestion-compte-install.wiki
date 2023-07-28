@@ -15,10 +15,15 @@
     * Service: The service created in step 2.
     * Click on "Enregistrer".
 
+![Screenshot 2023-07-28 at 18-14-27 Esapce membres @ Les 400 Coop](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/b15c780a-d18a-494b-9fde-d343d0e47654)
 
 ### C. Configure the Social Login App in NextCloud
 
 * Click on top right icon -> Administration Settings -> Administration -> Social login
+* Check the following settings:
+
+![Screenshot 2023-07-28 at 17-49-44 Social login - Administration settings - Nextcloud](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/732c22c5-5906-472c-ac4d-c78bc943948e)
+
 * Add a Custom OAuth2 entry with the following settings:
     * API Base URL: `https://membres.les400coop.fr`
     * Authorize url: `https://membres.les400coop.fr/oauth/v2/auth`
@@ -28,3 +33,8 @@
     * Client Secret: The client secret created in section B.2.
     * Display name claim: `name`
     * Default group: The "all members" group that will be used for the main shared folder. 
+
+![Screenshot 2023-07-28 at 17-50-13 Social login - Administration settings - Nextcloud](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/64e2c629-235a-41d1-b35b-a58328f51390)
+
+![Screenshot 2023-07-28 at 17-50-37 Social login - Administration settings - Nextcloud](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/70d6539f-7c28-4791-a7ce-52d06d91c122)
+
