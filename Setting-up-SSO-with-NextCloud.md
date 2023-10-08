@@ -21,6 +21,9 @@
 
 1. Log into NextCloud using the admin account, click on top right icon -> Administration Settings -> Administration -> Social login
 2. Check the following settings:
+    * "Prevent creating an account if the email address exists in another account"
+    * "Update user profile every login"
+    * "Disable notify admins about new users"
 
 ![Screenshot 2023-07-28 at 17-49-44 Social login - Administration settings - Nextcloud](https://github.com/Les400Coop/gestion-compte-install/assets/1915165/732c22c5-5906-472c-ac4d-c78bc943948e)
 
